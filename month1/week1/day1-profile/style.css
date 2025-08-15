@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap');
+
+body {
+      background-color: #f0f0f0;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+h1 {
+  color: #0066cc;
+  text-align: center;
+      font-family: 'Vazirmatn', sans-serif;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+  text-align: center;
+}
